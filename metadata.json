@@ -1,0 +1,5 @@
+{
+  "name": "Sermon Archive",
+  "description": "A comprehensive sermon archive application featuring series navigation, scripture indexing, and media playback.",
+  "requestFramePermissions": []
+}
